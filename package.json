@@ -1,0 +1,12 @@
+{
+  "name": "conversai",
+  "description": "Web app per la gestione di conversazioni con assistente simulato (Express + SQLite)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^6.0.1"
+  }
+}

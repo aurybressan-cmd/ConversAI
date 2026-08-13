@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConversAI</title>
+  <link rel="stylesheet" href="base.css">
+  <script src="js/api.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>ConversAI</h1>
+    <div class="header-actions">
+      <button type="button" class="sidebar-toggle" id="sidebar-toggle">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <nav id="sidebar">
+      <section class="sidebar-section">
+        <div class="sidebar-section-header">
+          <h2>Progetti</h2>
+          <button type="button" class="btn-icon" id="btn-new-project">+</button>
+        </div>
+        <ul id="project-list" class="nav-list"></ul>
+      </section>
+
+      <section class="sidebar-section">
+        <div class="sidebar-section-header">
+          <h2>Conversazioni</h2>
+          <button type="button" class="btn-icon" id="btn-new-conversation" disabled>+</button>
+        </div>
+        <ul id="conversation-list" class="nav-list"></ul>
+      </section>
+    </nav>
+
+    <main>
+      <div id="start-panel" class="start-panel">
+        <h2>Benvenuto in ConversAI</h2>
+        <p>Seleziona un progetto e una conversazione dalla sidebar, oppure creane di nuovi.</p>
+      </div>
+
+      <div id="conversation-box" class="conversation-box" hidden>
+        
+        <div class="chat-scroll-area">
+          <div class="chat-header">
+            <h2 id="chat-topic"></h2>
+          </div>
+
+          <section id="chat-history" class="chat-history">
+          </section>
+        </div>
+
+        <form id="prompt-form">
+          <textarea id="chat-input-field" placeholder="Scrivi un messaggio..." rows="2" required></textarea>
+          <button type="submit" id="btn-submit" class="btn-primary">Invia</button>
+        </form>
+      </div>
+
+      <p id="status-message" class="status-message"></p>
+    </main>
+  </div>
+
+  <footer>
+    <p>Progetto Applicazioni Web 2025/26 - Aurora Bressan</p>
+  </footer>
+</body>
+</html>
